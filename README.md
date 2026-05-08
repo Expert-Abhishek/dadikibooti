@@ -1,36 +1,58 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Dadi Ki Booti - Specialty Food E-commerce
+
+A modern, responsive e-commerce platform built with Next.js, Tailwind CSS, Shadcn UI, and Zustand for selling specialty Indian foods like rajma and dals.
+
+## Features
+
+- **Modern UI**: Built with Next.js 16, Tailwind CSS, and Shadcn UI components
+- **Responsive Design**: Optimized for desktop, tablet, and mobile devices
+- **Shopping Cart**: State management with Zustand for seamless cart operations
+- **Product Catalog**: Display of specialty food items with images and descriptions
+- **Earthy Aesthetic**: Warm browns, greens, and off-whites for an organic feel
+
+## Tech Stack
+
+- **Frontend**: Next.js 16 with App Router
+- **Styling**: Tailwind CSS with Shadcn UI components
+- **State Management**: Zustand
+- **Language**: TypeScript
+- **Icons**: Lucide React
 
 ## Getting Started
 
-First, run the development server:
-
+1. Install dependencies:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Run the development server:
+```bash
+npm run dev
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Project Structure
 
-## Learn More
+- `app/` - Next.js app directory with pages
+- `components/` - Reusable React components
+- `lib/` - Utility functions and store
+- `public/` - Static assets
 
-To learn more about Next.js, take a look at the following resources:
+## Pages
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- `/` - Home page with hero section and featured products
+- `/products` - Full product catalog
+- `/cart` - Shopping cart with quantity management
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Future Enhancements
 
-## Deploy on Vercel
+- Backend integration with API routes
+- User authentication
+- Payment gateway integration
+- Order management
+- Admin panel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Contributing
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project is set up for development. Feel free to add features and improve the codebase.
