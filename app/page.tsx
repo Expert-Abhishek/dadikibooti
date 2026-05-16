@@ -430,6 +430,36 @@ export default function Home() {
         </div>
       </section>
       <ReviewsSection/>  
-    </div>
+      {/* App Promotion Banner */}
+<div className="w-full  py-20 md:py-28 px-4 bg-slate-50 flex items-center justify-center">
+  <div className="relative overflow-hidden rounded-[2rem] border-2 border-amber-200 shadow-xl bg-slate-100 aspect-[1200/444] md:aspect-[1200/444] max-h-[444px]">
+    
+    {/* The Banner Graphic */}
+    <img 
+      src="/app-banner.png" /* Replace with your actual banner image URL or import */
+      alt="Download Dadi Ki Booti Mobile App" 
+      className="w-full h-full object-cover object-[68%_center] md:object-center block"
+    />
+
+
+
+    {/* Traditional Corner Accents matching your project UI style */}
+    <div className="absolute top-3 left-3 w-6 h-6 border-t-2 border-l-2 border-amber-400/30 rounded-tl-lg pointer-events-none" />
+    <div className="absolute top-3 right-3 w-6 h-6 border-t-2 border-r-2 border-amber-400/30 rounded-tr-lg pointer-events-none" />
+    <div className="absolute bottom-3 left-3 w-6 h-6 border-b-2 border-l-2 border-amber-400/30 rounded-bl-lg pointer-events-none" />
+    <div className="absolute bottom-3 right-3 w-6 h-6 border-b-2 border-r-2 border-amber-400/30 rounded-br-lg pointer-events-none" />
+  </div>
+</div>
+<div className="w-full overflow-hidden ">
+  <iframe 
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3506.1447038161587!2d77.3149830!3d28.4901840!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce761d7b1aa2d%3A0x6b10a4e72bd58cf9!2sFaridabad%2C%20Haryana!5e0!3m2!1sen!2sin!4v1715880000000!5m2!1sen!2sin" 
+    width="100%" 
+    height="450" 
+    className="border-0 block"
+   
+    loading="lazy" 
+    referrerPolicy="no-referrer-when-downgrade"
+  />
+</div></div>
   );
 }
