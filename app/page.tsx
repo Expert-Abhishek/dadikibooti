@@ -5,6 +5,7 @@ import Hero from "@/components/Hero";
 import ProductCard from "@/components/ProductCard";
 import { products } from "@/lib/products";
 import { Leaf, Truck, Star, Shield } from "lucide-react";
+import ReviewsSection from "./reviews/ReviewsSection";
 
 export default function Home() {
   const featuredProducts = products.slice(0, 3);
@@ -62,43 +63,49 @@ export default function Home() {
     <div className="min-h-screen bg-white">
       <Hero />
 
-      {/* Director Message Section */}
-      <section className="py-20 px-45 md:py-28 px-4 bg-white">
+     {/* Founder Message Section */}
+      <section className="py-20 px-40 md:py-28 px-4 bg-white">
         <div className="container mx-auto">
           <div className="grid gap-8 xl:grid-cols-[1.1fr_0.9fr_1.2fr] items-center">
+            {/* Left Column: Heading & Introduction */}
             <div className="max-w-xl">
-              <p className="text-sm uppercase tracking-[0.4em] text-emerald-700 font-semibold mb-4">Director Message</p>
-              <h2 className="text-5xl md:text-6xl font-semibold tracking-tight text-slate-900 mb-6">Manish Chauhan</h2>
+              <p className="text-sm uppercase tracking-[0.4em] text-emerald-700 font-semibold mb-4">Founder’s Message</p>
+              <h2 className="text-5xl md:text-6xl font-semibold tracking-tight text-slate-900 mb-6">Dadi Ki Booti</h2>
               <p className="text-lg text-slate-600 leading-relaxed mb-8">
-                With over 60 years of experience in the pulses manufacturing and processing industry, I have witnessed how quality, commitment, and innovation play a crucial role in building lasting relationships and a strong reputation.
+                “At Dadi Ki Booti, our journey began with a simple dream — to bring back the purity, taste, and trust that once existed in every grandmother’s kitchen.”
               </p>
-              <a href="/products" className="btn-primary">Explore More</a>
+              <a href="/products" className="btn-primary">Explore Our Story</a>
             </div>
 
+            {/* Center Column: Image Circle */}
             <div className="flex justify-center">
               <div className="relative h-80 w-80 rounded-full border-8 border-emerald-100 bg-emerald-50 shadow-[0_35px_80px_rgba(15,23,42,0.12)] flex items-center justify-center">
                 <div className="h-72 w-72 rounded-full bg-slate-200 shadow-inner flex items-center justify-center text-3xl font-bold text-slate-600">
                   <img
-                    src="https://cdn.prod.website-files.com/5ec7dad2e6f6295a9e2a23dd/66fcde00cf54d71747a52bac_upwork-profile-photo-tips.jpg"
-                    alt="Director Manish Chauhan"
+                    src="/ceo.jpeg"
+                    alt="Founder, Dadi Ki Booti"
                     className="h-full w-full object-cover rounded-full"
                   />
                 </div>
               </div>
             </div>
 
+            {/* Right Column: Detailed Message */}
             <div className="space-y-6">
               <p className="text-base text-slate-600 leading-relaxed">
-                Our vision at Mangat Ram Dal Mills Pvt. Ltd is to set new benchmarks in the industry by delivering premium-quality pulses that meet global standards.
+                Inspired by the natural richness of the mountains and traditional Indian values, we are committed to providing pure, natural, and authentic products made with care and honesty.
               </p>
               <p className="text-base text-slate-600 leading-relaxed">
-                We keep our promise with carefully sourced ingredients, modern processing, and a dedication to trusted service for every customer.
-              </p>
-                <p className="text-base text-slate-600 leading-relaxed">
-                Our vision at Mangat Ram Dal Mills Pvt. Ltd is to set new benchmarks in the industry by delivering premium-quality pulses that meet global standards.
+                For us, this is not just a business. It is a promise to deliver real flavors, untouched freshness, and the warmth of tradition to every home.
               </p>
               <p className="text-base text-slate-600 leading-relaxed">
-                We keep our promise with carefully sourced ingredients, modern processing, and a dedication to trusted service for every customer.
+                In a world full of artificial choices, we believe true quality still comes from nature.
+              </p>
+              <p className="text-xl font-bold italic text-emerald-800 pt-2">
+                “Purity is our identity.”
+              </p>
+              <p className="text-sm font-semibold tracking-wider text-slate-500 uppercase">
+                — Founder, Dadi Ki Booti
               </p>
             </div>
           </div>
@@ -236,7 +243,7 @@ export default function Home() {
           }
         `}</style>
 
-        <div className="container mx-auto relative z-10">
+      <div className="container mx-auto relative z-10">
           {/* Header with Ethnic Decoration */}
           <div className="text-center mb-20">
             <div className="flex items-center justify-center gap-4 mb-4">
@@ -251,8 +258,8 @@ export default function Home() {
               Why Choose <span className="text-emerald-700">Dadi Ki Booti</span>?
             </h2>
             <p className="text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed">
-              A journey from the sacred mountains to your home — 
-              <span className="text-amber-700 font-semibold">शुद्धता, परंपरा और विश्वास</span>
+              A journey from pristine nature straight to your home — 
+              <span className="text-amber-700 font-semibold ml-2">Purity, Heritage & Eternal Trust</span>
             </p>
           </div>
 
@@ -292,7 +299,7 @@ export default function Home() {
                   <div className="absolute top-0 right-0 w-20 h-20 bg-emerald-50 rounded-bl-[3rem] -mr-4 -mt-4 transition-all group-hover:scale-110" />
                   <div className="relative flex justify-center mb-6">
                     <div className="w-20 h-20 rounded-full bg-gradient-to-br from-emerald-500 to-emerald-700 flex items-center justify-center shadow-xl animate-pulse-glow relative z-10">
-                      <span className="text-3xl font-bold text-white">१</span>
+                      <span className="text-3xl font-bold text-white">1</span>
                       <div className="absolute inset-0 rounded-full border-2 border-white/30 animate-spin-slow" style={{ animationDuration: '10s' }} />
                     </div>
                   </div>
@@ -302,19 +309,15 @@ export default function Home() {
                         <path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/>
                       </svg>
                     </div>
-                    <h3 className="text-xl font-bold text-slate-900 mb-2">100% Natural</h3>
-                     <h3 className="text-l font-bold text-orange-900 mb-2">पूरी तरह प्राकृतिक</h3>
+                    <h3 className="text-xl font-bold text-slate-900 mb-1">100% Organic</h3>
+                    <h4 className="text-sm font-semibold text-amber-700 mb-3 tracking-wide uppercase">Purely From Nature</h4>
                     <p className="text-slate-600 text-sm leading-relaxed mb-4">
-
-Pure and natural ingredients. पहाड़ों की मिट्टी की असली ताकत, बिना किसी मिलावट के।</p>
+                      Sourced directly from fertile mountain soils, capturing authentic goodness with absolutely zero compromises.
+                    </p>
                     <div className="ethnic-gradient-border h-1 rounded-full w-16 mx-auto" />
                   </div>
                 </div>
-                <div className="hidden lg:flex justify-center mt-4">
-                  <svg width="40" height="24" viewBox="0 0 40 24" className="text-emerald-400 animate-bounce">
-                    <path d="M0 12h30M25 5l8 7-8 7" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" fill="none"/>
-                  </svg>
-                </div>
+                
               </div>
 
               {/* Step 2: No Chemicals */}
@@ -323,7 +326,7 @@ Pure and natural ingredients. पहाड़ों की मिट्टी �
                   <div className="absolute top-0 left-0 w-20 h-20 bg-amber-50 rounded-br-[3rem] -ml-4 -mt-4 transition-all group-hover:scale-110" />
                   <div className="relative flex justify-center mb-6">
                     <div className="w-20 h-20 rounded-full bg-gradient-to-br from-amber-500 to-amber-700 flex items-center justify-center shadow-xl animate-pulse-glow relative z-10" style={{ animationDelay: '0.5s' }}>
-                      <span className="text-3xl font-bold text-white">२</span>
+                      <span className="text-3xl font-bold text-white">2</span>
                       <div className="absolute inset-0 rounded-full border-2 border-white/30 animate-spin-slow" style={{ animationDuration: '12s', animationDirection: 'reverse' }} />
                     </div>
                   </div>
@@ -333,19 +336,15 @@ Pure and natural ingredients. पहाड़ों की मिट्टी �
                         <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
                       </svg>
                     </div>
-                    <h3 className="text-xl font-bold text-slate-900 mb-2">No Chemicals</h3>
-                      <h3 className="text-l font-bold text-orange-900 mb-2">कोई रसायन नहीं</h3>
+                    <h3 className="text-xl font-bold text-slate-900 mb-1">Zero Chemicals</h3>
+                    <h4 className="text-sm font-semibold text-amber-700 mb-3 tracking-wide uppercase">Chemical-Free Promise</h4>
                     <p className="text-slate-600 text-sm leading-relaxed mb-4">
-
-Absolutely free from harmful chemicals. कोई preservative नहीं, कोई artificial additive नहीं।</p>
+                      Completely free from synthetic additives, toxic pesticides, artificial fillers, or hidden preservatives.
+                    </p>
                     <div className="ethnic-gradient-border h-1 rounded-full w-16 mx-auto" />
                   </div>
                 </div>
-                <div className="hidden lg:flex justify-center mt-4">
-                  <svg width="40" height="24" viewBox="0 0 40 24" className="text-amber-400 animate-bounce" style={{ animationDelay: '0.2s' }}>
-                    <path d="M0 12h30M25 5l8 7-8 7" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" fill="none"/>
-                  </svg>
-                </div>
+                
               </div>
 
               {/* Step 3: Traditional Methods */}
@@ -354,7 +353,7 @@ Absolutely free from harmful chemicals. कोई preservative नहीं, क
                   <div className="absolute bottom-0 right-0 w-20 h-20 bg-cyan-50 rounded-tl-[3rem] -mr-4 -mb-4 transition-all group-hover:scale-110" />
                   <div className="relative flex justify-center mb-6">
                     <div className="w-20 h-20 rounded-full bg-gradient-to-br from-cyan-500 to-cyan-700 flex items-center justify-center shadow-xl animate-pulse-glow relative z-10" style={{ animationDelay: '1s' }}>
-                      <span className="text-3xl font-bold text-white">३</span>
+                      <span className="text-3xl font-bold text-white">3</span>
                       <div className="absolute inset-0 rounded-full border-2 border-white/30 animate-spin-slow" style={{ animationDuration: '15s' }} />
                     </div>
                   </div>
@@ -364,28 +363,24 @@ Absolutely free from harmful chemicals. कोई preservative नहीं, क
                         <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
                       </svg>
                     </div>
-                    <h3 className="text-xl font-bold text-slate-900 mb-2">Traditional Methods</h3>
-                             <h3 className="text-l font-bold text-orange-900 mb-2">देसी तरीके, दादी के नुस्खे</h3>
+                    <h3 className="text-xl font-bold text-slate-900 mb-1">Time-Tested Methods</h3>
+                    <h4 className="text-sm font-semibold text-amber-700 mb-3 tracking-wide uppercase">Grandma's Secrets</h4>
                     <p className="text-slate-600 text-sm leading-relaxed mb-4">
-
-Prepared using traditional and desi techniques — वही स्वाद, वही पोषण, जो दादी के ज़माने में था।</p>
+                      Crafted using ancestral heritage techniques to preserve the full-bodied flavor and rich nutrition of ancient times.
+                    </p>
                     <div className="ethnic-gradient-border h-1 rounded-full w-16 mx-auto" />
                   </div>
                 </div>
-                <div className="hidden lg:flex justify-center mt-4">
-                  <svg width="40" height="24" viewBox="0 0 40 24" className="text-cyan-400 animate-bounce" style={{ animationDelay: '0.4s' }}>
-                    <path d="M0 12h30M25 5l8 7-8 7" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" fill="none"/>
-                  </svg>
-                </div>
+              
               </div>
 
-              {/* Step 4: सीधे गांव से */}
+              {/* Step 4: Straight from the Village */}
               <div className="animate-fade-in-up delay-400">
                 <div className="card-hover-ethnic bg-white rounded-[2rem] p-6 shadow-lg border-2 border-emerald-100 relative overflow-hidden group">
                   <div className="absolute bottom-0 left-0 w-20 h-20 bg-emerald-50 rounded-tr-[3rem] -ml-4 -mb-4 transition-all group-hover:scale-110" />
                   <div className="relative flex justify-center mb-6">
                     <div className="w-20 h-20 rounded-full bg-gradient-to-br from-emerald-500 to-emerald-700 flex items-center justify-center shadow-xl animate-pulse-glow relative z-10" style={{ animationDelay: '1.5s' }}>
-                      <span className="text-3xl font-bold text-white">४</span>
+                      <span className="text-3xl font-bold text-white">4</span>
                       <div className="absolute inset-0 rounded-full border-2 border-white/30 animate-spin-slow" style={{ animationDuration: '8s', animationDirection: 'reverse' }} />
                     </div>
                   </div>
@@ -395,19 +390,13 @@ Prepared using traditional and desi techniques — वही स्वाद, �
                         <rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/>
                       </svg>
                     </div>
-                    <h3 className="text-xl font-bold text-slate-900 mb-2">Straight from the Village</h3>
-                          <h3 className="text-l font-bold text-orange-900 mb-2"> सीधे गांव से</h3>
+                    <h3 className="text-xl font-bold text-slate-900 mb-1">Direct From Farms</h3>
+                    <h4 className="text-sm font-semibold text-amber-700 mb-3 tracking-wide uppercase">Straight To You</h4>
                     <p className="text-slate-600 text-sm leading-relaxed mb-4">
-
-Bringing the goodness of villages to your home. किसान से सीधे, बिना किसी बिचौलिये के।</p>
+                      Sourced directly from local farmers with full transparency—completely bypassing profit-hungry middlemen.
+                    </p>
                     <div className="ethnic-gradient-border h-1 rounded-full w-16 mx-auto" />
                   </div>
-
-                </div>
-                  <div className="hidden lg:flex justify-center mt-4">
-                  <svg width="40" height="24" viewBox="0 0 40 24" className="text-emerald-400 animate-bounce">
-                    <path d="M0 12h30M25 5l8 7-8 7" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" fill="none"/>
-                  </svg>
                 </div>
               </div>
 
@@ -423,10 +412,10 @@ Bringing the goodness of villages to your home. किसान से सीध
                   <span className="text-3xl">🌾</span>
                   <div className="text-center">
                     <p className="text-2xl md:text-3xl font-bold text-slate-800">
-                      <span className="text-emerald-700">"गांव की सच्ची पहचान,</span>
-                      <span className="text-amber-600"> अब आपके घर तक!"</span>
+                      <span className="text-emerald-700">"The Authentic Taste of Heritage,</span>
+                      <span className="text-amber-600"> Delivered Right to Your Doorstep!"</span>
                     </p>
-                    <p className="text-sm text-slate-500 mt-2 font-medium tracking-wide">Bringing nature's goodness to your family</p>
+                    <p className="text-sm text-slate-500 mt-2 font-medium tracking-wide">Bringing nature's finest goodness to your loving family</p>
                   </div>
                   <span className="text-3xl">🏠</span>
                 </div>
@@ -437,8 +426,10 @@ Bringing the goodness of villages to your home. किसान से सीध
               </div>
             </div>
           </div>
+
         </div>
-      </section>  
+      </section>
+      <ReviewsSection/>  
     </div>
   );
 }

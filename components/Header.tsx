@@ -20,9 +20,24 @@ export default function Header() {
       <div className="container mx-auto px-4 py-5">
         <div className="flex items-center justify-between">
           {/* Logo */}
-          <Link href="/" className="text-2xl md:text-3xl font-bold bg-gradient-to-r from-emerald-600 to-teal-700 bg-clip-text text-transparent hover:opacity-80 transition-opacity">
-            Dadi Ki Booti
-          </Link>
+         <Link 
+      href="/" 
+      className="inline-block transition-transform duration-200 active:scale-95 hover:opacity-90"
+    >
+      {/* Responsive Container:
+        - Mobile: height 40px (h-10)
+        - Tablet/Desktop: height 56px (md:h-14)
+      */}
+      <div className="relative h-10 w-auto md:h-14 flex items-center">
+        <img
+          src="/logo.png"
+          alt="Dadi Ki Booti Logo"
+          className="h-full w-auto object-contain max-w-full"
+          loading="eager"
+          decoding="async"
+        />
+      </div>
+    </Link>
 
           {/* Search Bar - Hidden on Mobile */}
           <div className="hidden md:flex flex-1 mx-8">
